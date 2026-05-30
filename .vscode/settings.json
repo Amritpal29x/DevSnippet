@@ -1,0 +1,21 @@
+{
+  "editor.codeActionsOnSave": {
+    "source.fixAll": "explicit",
+    "source.organizeImports": "explicit",
+    "source.sortMembers": "explicit"
+  },
+  "files.exclude": {
+    "**/.expo": true,
+    "**/dist-check": true,
+    "**/dist": true,
+    "**/web-build": true,
+    "**/expo-web*.log": true
+  },
+  "search.exclude": {
+    "**/.expo": true,
+    "**/dist-check": true,
+    "**/dist": true,
+    "**/web-build": true,
+    "**/node_modules": true
+  }
+}
